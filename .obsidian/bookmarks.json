@@ -1,0 +1,34 @@
+﻿{
+    "items":  [
+                  {
+                      "path":  "_brain/00-HOME.md",
+                      "title":  "الدماغ - الرئيسية",
+                      "type":  "file",
+                      "ctime":  1
+                  },
+                  {
+                      "path":  "_brain/07-فهرس-الملفات-الكامل.md",
+                      "title":  "الفهرس الكامل",
+                      "type":  "file",
+                      "ctime":  2
+                  },
+                  {
+                      "path":  "_brain/06-تدقيق-الروابط.md",
+                      "title":  "تدقيق الروابط",
+                      "type":  "file",
+                      "ctime":  3
+                  },
+                  {
+                      "path":  "_brain/concepts/research-families.md",
+                      "title":  "العائلات السبع",
+                      "type":  "file",
+                      "ctime":  4
+                  },
+                  {
+                      "path":  "_brain/شبكة-MIHAKK.canvas",
+                      "title":  "Canvas",
+                      "type":  "file",
+                      "ctime":  5
+                  }
+              ]
+}

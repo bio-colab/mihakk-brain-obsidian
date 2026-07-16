@@ -1,0 +1,10 @@
+{
+  "showUnsupportedFiles": true,
+  "attachmentFolderPath": "_brain/attachments",
+  "alwaysUpdateLinks": true,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "_brain/inbox",
+  "useMarkdownLinks": false,
+  "showLineNumber": false,
+  "promptDelete": true
+}

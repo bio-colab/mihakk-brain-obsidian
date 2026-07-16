@@ -1,0 +1,227 @@
+{
+  "main": {
+    "id": "d798d47dae4cd2c1",
+    "type": "split",
+    "children": [
+      {
+        "id": "9f442f9e1666c4e0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7248e5ea1d1fe3e7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "_brain/00-HOME.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "00-HOME"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "cfe62f4cae53f38e",
+    "type": "split",
+    "children": [
+      {
+        "id": "d4223dc70fefaee5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3b9ba5fa1a529d03",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "مستكشف الملفات"
+            }
+          },
+          {
+            "id": "ef63ab4b1f92950a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "البحث"
+            }
+          },
+          {
+            "id": "c8b97d111362e297",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "الإشارات المرجعية"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "2a372d2afb091229",
+    "type": "split",
+    "children": [
+      {
+        "id": "8eb70f5b58265411",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "be37ef3222749c84",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "_brain/00-HOME.md",
+                "collapseAll": true,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": true,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "روابط خلفية لـ 00-HOME"
+            }
+          },
+          {
+            "id": "c0e84d4b5d930820",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "_brain/00-HOME.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "الروابط الصادرة من 00-HOME"
+            }
+          },
+          {
+            "id": "4894a002ec814db1",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "وسوم"
+            }
+          },
+          {
+            "id": "88d44eb321e50190",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "جميع الخصائص"
+            }
+          },
+          {
+            "id": "d26fccdd023ce77b",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "_brain/00-HOME.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "المخطط التفصيلي لـ 00-HOME"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:إفتح الانتقال السريع": false,
+      "graph:إفتح العرض البياني": false,
+      "canvas:إنشاء لوحة بصرية جديدة": false,
+      "daily-notes:إفتح ملاحظة اليوم": false,
+      "templates:أدرج قالب": false,
+      "command-palette:إفتح لوحة الأوامر": false,
+      "bases:إنشاء قاعدة جديدة": false
+    }
+  },
+  "active": "7248e5ea1d1fe3e7",
+  "lastOpenFiles": [
+    "_brain/04-DAG-التشغيل.md",
+    "_brain/05-ملكية-السيمات.md",
+    "_brain/06-تدقيق-الروابط.md",
+    "_brain/07-فهرس-الملفات-الكامل.md",
+    "_brain/08-الصيانة-الآلية.md",
+    "_brain/شبكة-MIHAKK.canvas",
+    "_brain/README.md",
+    "_brain/00-HOME.md",
+    "_brain/01-شبكة-المحكات.md",
+    "_brain/03-الأدوات-والسكربتات.md",
+    "_brain/templates/daily.md",
+    "literature-review-auditor-skill/references/repair-protocol.md",
+    "بدون عنوان.canvas",
+    "_brain/concepts/research-families.md",
+    "_brain/scripts/sync_place_marker.py",
+    "_brain/scripts/brain_doctor.py",
+    "_brain/scripts",
+    "_brain/inbox/تقرير-الفحص.md",
+    "_brain.zip",
+    "_brain/daily",
+    "_brain/concepts/confidence-ladder.md",
+    "_brain/concepts/ethical-wall.md",
+    "_brain/concepts/findings-schema.md",
+    "_brain/_rebuild_gaps.py",
+    "_brain/hubs/methodology.md",
+    "_brain/attachments",
+    "_brain/inbox",
+    "_brain/templates/hub-skill.md",
+    "_brain/templates",
+    "_brain/concepts/word-integration.md",
+    "_brain/concepts/seam-ownership.md",
+    "_brain/concepts/scoring-profile.md",
+    "_brain/concepts/report-template.md",
+    "_brain/concepts/repair-protocol.md",
+    "_brain/concepts/place-marker.md",
+    "_brain/concepts/paradigm-triage.md",
+    "_brain/concepts/originality-vs-significance.md",
+    "_brain/concepts"
+  ]
+}
